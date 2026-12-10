@@ -8,7 +8,7 @@
 %global uuid breezydesktop@xronlinux.com
 
 Name:           breezy-desktop
-Version:        2.12.4
+Version:        2.13.1
 Release:        1%{?dist}
 Summary:        XR virtual desktop for GNOME and KDE Plasma
 License:        GPL-3.0-or-later
@@ -190,6 +190,9 @@ appstream-util validate --nonet %{buildroot}%{_metainfodir}/*.metainfo.xml
 %{_metainfodir}/com.xronlinux.BreezyDesktop.KWin.metainfo.xml
 
 %changelog
+* Thu Dec 10 2026 Simone Caronni <negativo17@gmail.com> - 2.13.1-1
+- Update to 2.13.1.
+
 * Fri Nov 06 2026 Simone Caronni <negativo17@gmail.com> - 2.12.4-1
 - Update to 2.12.4.
 
